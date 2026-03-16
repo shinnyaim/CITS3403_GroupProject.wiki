@@ -9,4 +9,18 @@ Welcome to the CITS3403_GroupProject wiki!
 - Notes application (Shin)
 - Gym tracker (Nafis)
 
-- Next meeting will have more detailed ideas. ``
+- Next meeting will have more detailed ideas.
+
+
+# # MEETING 2 16/3/26
+
+- Discussed each idea in detail
+- Choose the choice-based game to continue with
+
+- Next to do:
+  - User stories (10)
+    - Split amongst ourselves
+  - List of main pages
+  - Which CSS framework to use
+
+
