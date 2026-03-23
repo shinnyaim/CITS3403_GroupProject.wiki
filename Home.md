@@ -12,7 +12,7 @@ Welcome to the CITS3403_GroupProject wiki!
 - Next meeting will have more detailed ideas.
 
 
-# # MEETING 2 16/3/26
+# MEETING 2 16/3/26
 
 - Discussed each idea in detail
 - Choose the choice-based game to continue with
