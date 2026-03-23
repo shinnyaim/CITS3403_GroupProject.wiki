@@ -24,3 +24,13 @@ Welcome to the CITS3403_GroupProject wiki!
   - Which CSS framework to use
 
 
+# MEETING 3 3 23/3/26
+- Discussed UI
+- Identify concerns with the plan 
+
+Next to do:
+- Consult with the lab facilitator 
+- multiplayer 
+- event cards database
+
+
