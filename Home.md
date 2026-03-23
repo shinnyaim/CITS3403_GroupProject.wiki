@@ -1,6 +1,6 @@
 Welcome to the CITS3403_GroupProject wiki!
 
-# MEETING 1 13/3/26
+# MEETING 1 - 13/3/26
 
 - Discussed potential project ideas
 - Choice-based game OR Board game (Jo)
@@ -12,7 +12,7 @@ Welcome to the CITS3403_GroupProject wiki!
 - Next meeting will have more detailed ideas.
 
 
-# MEETING 2 16/3/26
+# MEETING 2 - 16/3/26
 
 - Discussed each idea in detail
 - Choose the choice-based game to continue with
@@ -24,7 +24,7 @@ Welcome to the CITS3403_GroupProject wiki!
   - Which CSS framework to use
 
 
-# MEETING 3 3 23/3/26
+# MEETING 3 - 23/3/26
 - Discussed UI
 - Identify concerns with the plan 
 
