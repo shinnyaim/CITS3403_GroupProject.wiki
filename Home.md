@@ -3,7 +3,7 @@ Welcome to the CITS3403_GroupProject wiki!
 # MEETING 1 13/3/26
 
 - Discussed potential project ideas
-- Choice-based game OR Board game (Multiplayer??)
+- Choice-based game OR Board game (Jo)
 - Uni life sim (Nafis)
 - Study planner (Shin)
 - Notes application (Shin)
