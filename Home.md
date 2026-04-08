@@ -33,4 +33,16 @@ Next to do:
 - multiplayer 
 - event cards database
 
+# MEETING 4 - 30/3/26
+- Discussed the skeleton of pages 
+- Delegated which pages will be done by who
+- Set a deadline for the end of the study break to complete the structure of the pages
+
+# MEETING 5 - 8/4/26
+- Discussed current progress
+- Creating issues on github
+- Created branches based on features we are working on
+
+
+
 
