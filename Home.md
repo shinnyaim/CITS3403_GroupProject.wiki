@@ -1,5 +1,9 @@
 Welcome to the CITS3403_GroupProject wiki!
 
+# *** IMPORTANT ***
+- Dont upload actual db to github, use SEED file
+- Dont upload ignition key to github??? (keep in local environment) 
+
 # MEETING 1 - 13/3/26
 
 - Discussed potential project ideas
@@ -46,8 +50,4 @@ Next to do:
 # MEETING 6 - 15/4/26
 - Discussed how to do backend (Flask)
 - Discussed the event cards and character cards
-
-# *** IMPORTANT ***
-- Dont upload actual db to github, use SEED file
-- Dont upload ignition key to github??? (keep in local environment) 
 
