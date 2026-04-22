@@ -47,5 +47,7 @@ Next to do:
 - Discussed how to do backend (Flask)
 - Discussed the event cards and character cards
 
-
+*** IMPORTANT ***
+- Dont upload actual db to github, use SEED file
+- Dont upload key to github???
 
