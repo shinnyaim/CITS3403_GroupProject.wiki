@@ -43,6 +43,9 @@ Next to do:
 - Creating issues on github
 - Created branches based on features we are working on
 
+# MEETING 6 - 15/4/26
+- Discussed how to do backend (Flask)
+- Discussed the event cards and character cards
 
 
 
