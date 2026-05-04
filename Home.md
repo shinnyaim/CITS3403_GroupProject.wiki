@@ -51,3 +51,12 @@ Next to do:
 - Discussed how to do backend (Flask)
 - Discussed the event cards and character cards
 
+# MEETING 7 - 4/5/26
+- Discussed what we have done so far
+ - Html for gameplay 
+ - Folder structure 
+
+Need to next:
+- Finish html for gameplay and leaderboard (Jo)
+- Finish folder structure (Shin)
+- Work out the logic for backend (Gameplay and leaderboard) (Nafis)
