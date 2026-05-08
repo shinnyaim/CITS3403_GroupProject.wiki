@@ -60,3 +60,15 @@ Need to next:
 - Finish html for gameplay and leaderboard (Jo)
 - Finish folder structure (Shin)
 - Work out the logic for backend (Gameplay and leaderboard) (Nafis)
+
+# MEETING 8 - 8/5/26
+- Discussed what we have done so far 
+ - Backend for gameround 
+ - file structure after merging (class names)
+
+NEXT TO DO:
+- Leaderboard html and backend 
+- User profile (saving username email to db, gamelog with scores, save passwords??)
+- Html pages resizing & adjusting elements
+- Backend for gameround (home button, play button, random teammates again)
+- Class names fix
