@@ -146,7 +146,17 @@ Need to next:
 
 NEXT TO DO:
 - Leaderboard html and backend 
-- User profile (saving username email to db, gamelog with scores, save passwords??)
+- User profile (saving username, email to db, gamelog with scores, save passwords??)
 - Html pages resizing & adjusting elements
 - Backend for gameround (home button, play button, random teammates again)
 - Class names fix
+
+# MEETING 9 13/5/26
+- Discussed gameplay implemented so far, the leaderboard frontend.
+- Debugged merging the authentication branch to main
+
+NEXT TODO:
+- Leaderboard backend 
+- Game session saves and score save
+- Jinja templates for the menu bar on pages
+- 
