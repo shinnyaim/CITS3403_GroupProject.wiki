@@ -62,10 +62,7 @@ Welcome to the CITS3403_GroupProject wiki!
 
 ## 10. README — Description, members, launch instructions, test instructions
 
-- ❌ **FIX**: Application description is placeholder text ("Description of app's purpose, explain design and use") — replace with actual description of the Group Project Simulator
-- ❌ **FIX**: Launch instructions are placeholder ("...") — add actual steps (create venv, install requirements, set SECRET_KEY, flask db upgrade, python seed.py, flask run)
-- ⚠️ App name at top is placeholder ("Name of App")
-
+✅ 
 ---
 
 ## PRIORITY FIX ORDER
