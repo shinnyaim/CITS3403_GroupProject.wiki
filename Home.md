@@ -10,8 +10,7 @@ Welcome to the CITS3403_GroupProject wiki!
 
 ## 2. DESIGN — Engaging, effective, intuitive
 
-- ⚠️ Game round page could be overwhelming — three-column layout may confuse on first visit
-- ⚠️ No onboarding tooltip or first-time-user guidance during gameplay
+- ✅
 
 ---
 
@@ -30,7 +29,6 @@ Welcome to the CITS3403_GroupProject wiki!
 
 ## 4. CSS — Valid code, wide range of selectors/classes, responsive
 
-- ❌ **FIX**: `gameRound.css` has NO media queries — the most important page is not responsive. The three-column layout (20% / flex / 20%) will break on mobile. Add breakpoints to stack teammates, game area, and event log vertically
 - ⚠️ Several CSS files override global `body` styles (e.g., `How_to_play.css` sets `body { padding }`, `outcome.css` sets `body { overflow: hidden }`) — scope these to page-specific wrapper classes instead
 - ⚠️ Consider validating CSS through W3C CSS validator as mentioned in lectures
 
@@ -39,39 +37,25 @@ Welcome to the CITS3403_GroupProject wiki!
 ## 5. JAVASCRIPT — Valid code, validation, DOM manipulation, AJAX
 
 
-- ❌ **FIX**: No client-side form validation on auth forms — add checks for empty fields, email format, password length before submission (lectures covered this as an important use of JS events)
-- ❌ **FIX**: `grp-project-name.js` doesn't validate empty group name input before proceeding
 - ⚠️ `functions.py` contains `checkCreds(storedPW, inputPw)` which does plaintext comparison — not used in routes but could confuse a marker. Remove or update to use hash checking
-- ⚠️ No error handling on some fetch calls (e.g., `loading.js` doesn't handle failed teammate fetch)
 
 ---
 
 ## 6. FLASK CODE — Organised, commented, non-trivial logic
 
 - ❌ **FIX**: Auth forms use raw `request.form.get()` instead of WTForms `validate_on_submit()` — the lectures explicitly taught the three-step WTForms pattern (forms.py class → Jinja template with `form.hidden_tag()` → `validate_on_submit()` in route) and this is expected
-- ⚠️ No server-side validation on form inputs (username length, email format, password strength)
-- ⚠️ Some routes lack error handling (e.g., `update_session` doesn't check if session exists before modifying)
 
 ---
 
 ## 7. DATA MODELS — Well-considered schema, authentication, migrations
 
-- ❌ **FIX**: No evidence of actual migration files — the slides state explicitly: "To get the highest marks you will need to perform at least two database migrations." Run `flask db init`, then make schema changes and run `flask db migrate` + `flask db upgrade` at least twice
-- ⚠️ `GameSession.morale` defaults to 100 in the model but game starts at 70 in JS — inconsistency
+- ✅
 
 ---
 
 ## 8. TESTING — 5+ unit tests, 5+ Selenium tests
 
-- ❌ **FIX**: All unit tests are trivial — they only test standalone utility functions (`passwordsMatch`, `isValidEmail`, `checkCreds`, `canAccessSession`, `updateProgress`). The lecturer explicitly warned: "We will this year be giving marks for the relevance of the tests... please write some tests, think about what tests would be useful for your application." Add tests that:
-  - Test Flask routes via `self.client.get()` and `self.client.post()` (e.g., login, signup, API endpoints)
-  - Test game session creation and state updates
-  - Test leaderboard data ordering
-  - Test score calculation and grade conversion
-  - Test edge cases (morale hitting 0, progress capping at 100)
-  - Test authentication required routes return 401/redirect
-
-- ❌ **FIX**: `setUpClass` is defined TWICE — once at line 22 and again at line 97. The second definition overrides the first. Python only keeps the last definition of a method. This means the first `setUpClass` (which just starts the server) is never used. This likely works by accident since the second one also starts the server, but it's a code quality issue — merge them into one
+- ✅
 - ⚠️ Test 2 (`test_leaderboard_has_players`) will fail on a fresh/empty database with no ended game sessions — the test assumes data exists. Consider seeding a completed game session in `setUpClass`, or handle the empty-state case
 - ⚠️ `_login()` helper in `test.py` (unit tests) POSTs to `/auth/login` but your actual route is `/auth` — this helper would fail if used
 
@@ -79,13 +63,7 @@ Welcome to the CITS3403_GroupProject wiki!
 
 ## 9. SECURITY — Passwords, CSRF, environment variables
 
-- ❌ **CRITICAL FIX**: No CSRF tokens on any forms — `auth.html` login and signup forms have plain `<form method="POST">` without `{{ form.hidden_tag() }}` or any CSRF token. The lectures and slides are explicit: "please make sure you do have those in every form that you're creating." This is the single biggest security gap. Fix by either:
-  - (Recommended) Creating WTForms classes and using `form.hidden_tag()` in templates
-  - (Minimum) Adding `CSRFProtect(app)` from Flask-WTF and inserting `{{ csrf_token() }}` in forms
-- ❌ **FIX**: API endpoints `/api/session/update` and `/api/session/end` lack authentication — anyone can POST with a guessed session ID. Add `@login_required` and verify `session.user_id == current_user.id`
-- ❌ **FIX**: `/api/random-teammates` and `/api/random-event` are publicly accessible with no auth check
-- ⚠️ `config.py` uses `os.getenv('SECRET_KEY')` without a fallback — if the env var is missing, `SECRET_KEY` will be `None`, which could cause security issues. Consider adding a check or fallback
-- ⚠️ No password strength requirements enforced on signup
+- ✅
 
 ---
 
