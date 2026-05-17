@@ -16,14 +16,7 @@ Welcome to the CITS3403_GroupProject wiki!
 
 ## 3. HTML — Valid code, wide range of elements, Jinja templates
 
-
-- ❌ **FIX**: `base.html` viewport meta tag syntax error — comma outside `content` attribute: should be `content="width=device-width, initial-scale=1.0"`
-- ❌ **FIX**: `base.html` loads Bootstrap CSS twice (v4.6.2 and v4.4.1) — remove one
-- ❌ **FIX**: `auth.html` signup form has duplicate `<input type="hidden" name="action" value="signup"/>`
-- ❌ **FIX**: `profile.html` has unclosed `<div>` tags — modal nesting is broken
-- ❌ **FIX**: `How_to_play.html` has stray backtick character: `<div class="mt-4">`` `
-- ⚠️ Consider running HTML through W3C validator — the lectures mentioned this as expected practice
-- ⚠️ Some pages use inline `onclick` handlers (e.g., `onclick="window.location.href='...'"`) — prefer `addEventListener` for cleaner separation of concerns
+- ✅
 
 ---
 
