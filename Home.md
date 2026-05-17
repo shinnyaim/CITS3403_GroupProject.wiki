@@ -22,16 +22,14 @@ Welcome to the CITS3403_GroupProject wiki!
 
 ## 4. CSS — Valid code, wide range of selectors/classes, responsive
 
-- ⚠️ Several CSS files override global `body` styles (e.g., `How_to_play.css` sets `body { padding }`, `outcome.css` sets `body { overflow: hidden }`) — scope these to page-specific wrapper classes instead
-- ⚠️ Consider validating CSS through W3C CSS validator as mentioned in lectures
+- ✅
 
 ---
 
 ## 5. JAVASCRIPT — Valid code, validation, DOM manipulation, AJAX
 
 
-- ⚠️ `functions.py` contains `checkCreds(storedPW, inputPw)` which does plaintext comparison — not used in routes but could confuse a marker. Remove or update to use hash checking
-
+- ✅
 ---
 
 ## 6. FLASK CODE — Organised, commented, non-trivial logic
