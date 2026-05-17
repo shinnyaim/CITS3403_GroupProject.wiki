@@ -36,7 +36,7 @@ Welcome to the CITS3403_GroupProject wiki!
 
 ## 6. FLASK CODE — Organised, commented, non-trivial logic
 
-- ❌ **FIX**: Auth forms use raw `request.form.get()` instead of WTForms `validate_on_submit()` — the lectures explicitly taught the three-step WTForms pattern (forms.py class → Jinja template with `form.hidden_tag()` → `validate_on_submit()` in route) and this is expected
+- ✅
 
 ---
 
@@ -49,8 +49,6 @@ Welcome to the CITS3403_GroupProject wiki!
 ## 8. TESTING — 5+ unit tests, 5+ Selenium tests
 
 - ✅
-- ⚠️ Test 2 (`test_leaderboard_has_players`) will fail on a fresh/empty database with no ended game sessions — the test assumes data exists. Consider seeding a completed game session in `setUpClass`, or handle the empty-state case
-- ⚠️ `_login()` helper in `test.py` (unit tests) POSTs to `/auth/login` but your actual route is `/auth` — this helper would fail if used
 
 ---
 
@@ -65,18 +63,6 @@ Welcome to the CITS3403_GroupProject wiki!
 ✅ 
 ---
 
-## PRIORITY FIX ORDER
-
-1. **CSRF tokens** — Add to all forms. Biggest single mark impact (Security + Flask Code categories)
-2. **Database migrations** — Run at least 2 migrations and commit the migration files
-3. **Unit tests** — Replace/supplement trivial tests with route tests and game logic tests
-4. **Game round responsiveness** — Add media queries to `gameRound.css`
-5. **Auth on API routes** — Add `@login_required` and ownership checks to unprotected endpoints
-6. **README** — Replace all placeholder text with actual content
-7. **Client-side form validation** — Add JS validation to auth and group name forms
-8. **HTML fixes** — Fix meta tag, duplicate Bootstrap, stray backtick, unclosed divs
-9. **Selenium fix** — Merge duplicate `setUpClass` methods; seed leaderboard data for test 2
-10. **Fix `_login()` test helper** — Route is `/auth` not `/auth/login`
 
 
 # *** IMPORTANT ***
